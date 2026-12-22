@@ -1,0 +1,16 @@
+problem,problem_group,complaints,unresolved,total
+"Cálculo de juros, saldo devedor (contestação, solicitação de histórico, dúvidas)",Cobrança / Contestação,190034,0.8385,38736.0000
+Cobrança indevida / abusiva para alterar ou cancelar o contrato,Cobrança / Contestação,190651,0.6104,34182.0000
+Renegociação / parcelamento de dívida,Cobrança / Contestação,159792,0.6954,33782.0000
+Suspensão ou desligamento indevido do serviço,Vício de Qualidade,83708,0.9325,29308.0000
+Dificuldade / atraso na devolução de valores pagos / reembolso / retenção de valores,Cobrança / Contestação,115878,0.4993,22478.0000
+Cobrança por serviço/produto não contratado / não reconhecido / não solicitado,Cobrança / Contestação,126160,0.5859,19352.0000
+Oferta não cumprida / serviço não fornecido/ venda enganosa / publicidade enganosa,Contrato / Oferta,76950,0.5620,18841.0000
+"Cobrança de tarifas, taxas, valores não previstos / não informados",Cobrança / Contestação,113018,0.6600,18813.0000
+SAC - Demanda não resolvida / não respondida / respondida após o prazo,Atendimento / SAC,66964,0.5921,12972.0000
+Dificuldade de contato / demora no atendimento,Atendimento / SAC,51696,0.6646,11866.0000
+Não entrega / demora na entrega do produto,Entrega do Produto,59468,0.4617,10469.0000
+Produto danificado / não funciona - Dificuldade em trocar ou consertar no prazo de garantia,Vício de Qualidade,37618,0.6433,10282.0000
+Negativação indevida referente à pagamento já efetuado,Cobrança / Contestação,83484,0.5292,9161.0000
+"Coleta, uso ou compartilhamento indevido ou não autorizado de dados pessoais ou financeiros",Dados Pessoais e Privacidade,51089,0.6796,8036.0000
+Cobrança em duplicidade / Cobrança referente a pagamento já efetuado,Cobrança / Contestação,40247,0.5659,7149.0000

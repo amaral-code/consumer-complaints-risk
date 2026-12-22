@@ -1,0 +1,337 @@
+segment,company,complaints,answered,evaluated,unresolved,expected,segment_rate,rate,adjusted,low,high,verdict
+Administradoras de Consórcios,Consórcio Embracon,770,0.9792,279,221.0000,216.9941,0.7568,0.7921,0.7708,0.7207,0.8131,same
+Administradoras de Consórcios,Porto Seguro Consórcios,969,0.7719,326,242.0000,241.3245,0.7568,0.7423,0.7589,0.7077,0.8044,same
+Administradoras de Consórcios,Consórcio Nacional Honda,1824,1.0000,509,368.0000,381.7174,0.7568,0.7230,0.7296,0.6888,0.7671,same
+Agua e Saneamento,Águas do Rio,1383,0.8778,479,377.0000,305.0836,0.6241,0.7871,0.7713,0.7332,0.8049,worse
+Agua e Saneamento,Corsan,628,0.9920,240,173.0000,150.4161,0.6241,0.7208,0.7178,0.6582,0.7706,worse
+Agua e Saneamento,Copasa - Companhia de Saneamento de Minas Gerais,1419,1.0000,484,340.0000,304.9649,0.6241,0.7025,0.6958,0.6540,0.7345,worse
+Agua e Saneamento,Cagece,712,1.0000,245,151.0000,152.0148,0.6241,0.6163,0.6200,0.5574,0.6790,same
+Agua e Saneamento,Sanepar,817,0.9755,219,106.0000,135.5379,0.6241,0.4840,0.4881,0.4222,0.5546,better
+Agua e Saneamento,Sabesp,4352,0.9798,1390,665.0000,863.1208,0.6241,0.4784,0.4809,0.4546,0.5073,better
+Aluguel de Carros,Unidas Rent a Car,1572,0.9828,638,462.0000,363.1438,0.5645,0.7241,0.7182,0.6825,0.7512,worse
+Aluguel de Carros,Localiza Meoo,517,0.7776,240,102.0000,127.7996,0.5645,0.4250,0.4505,0.3860,0.5176,better
+Aluguel de Carros,Localiza Rent a Car,2192,0.9060,812,355.0000,461.9218,0.5645,0.4372,0.4338,0.4004,0.4679,better
+Bancos de Dados e Cadastros de Consumidores,Serasa Experian,94103,0.9991,24978,17736.0000,17540.7447,0.7018,0.7101,0.7097,0.7040,0.7153,worse
+Bancos de Dados e Cadastros de Consumidores,Boa Vista Serviços - SCPC (Serviço Central de Proteção ao Crédito),3922,0.8786,859,537.0000,598.8315,0.7018,0.6251,0.6294,0.5963,0.6613,better
+Bancos de Dados e Cadastros de Consumidores,SPC Brasil,1934,1.0000,484,220.0000,338.8503,0.7018,0.4545,0.4557,0.4117,0.5003,better
+"Bancos, Financeiras e Administradoras de Cartão",Banpará,1314,0.9939,392,349.0000,291.3357,0.7253,0.8903,0.8689,0.8349,0.8955,worse
+"Bancos, Financeiras e Administradoras de Cartão",meutudo (Antiga Parati Financeira),2180,1.0000,643,559.0000,474.9299,0.7253,0.8694,0.8537,0.8260,0.8772,worse
+"Bancos, Financeiras e Administradoras de Cartão",Facta Financeira,11494,0.9904,3257,2682.0000,2305.2347,0.7253,0.8235,0.8439,0.8301,0.8569,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Santander,68563,0.9999,18675,15694.0000,13542.6829,0.7253,0.8404,0.8405,0.8352,0.8457,worse
+"Bancos, Financeiras e Administradoras de Cartão",Santander Financiamentos (Aymoré),7843,0.9996,1960,1652.0000,1433.9711,0.7253,0.8429,0.8356,0.8190,0.8509,worse
+"Bancos, Financeiras e Administradoras de Cartão",Capital Consig,3986,0.9965,1030,851.0000,740.1187,0.7253,0.8262,0.8340,0.8094,0.8561,worse
+"Bancos, Financeiras e Administradoras de Cartão",BRB - Banco de Brasília,9219,0.9624,2953,2394.0000,2092.0140,0.7253,0.8107,0.8300,0.8151,0.8441,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco BRP,867,0.6436,240,206.0000,180.2631,0.7253,0.8583,0.8289,0.7808,0.8660,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Pine,7314,0.9061,2047,1684.0000,1473.9069,0.7253,0.8227,0.8287,0.8114,0.8448,worse
+"Bancos, Financeiras e Administradoras de Cartão",UP.P,942,0.9522,248,208.0000,182.3046,0.7253,0.8387,0.8276,0.7773,0.8676,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Sicoob (antigo Bancoob),1935,0.9189,484,404.0000,354.6795,0.7253,0.8347,0.8262,0.7908,0.8563,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Original,1279,0.9914,368,320.0000,280.9386,0.7253,0.8696,0.8262,0.7898,0.8553,worse
+"Bancos, Financeiras e Administradoras de Cartão",Will Bank,10557,0.8240,2422,1937.0000,1738.0980,0.7253,0.7998,0.8083,0.7917,0.8240,worse
+"Bancos, Financeiras e Administradoras de Cartão",QI Tech,1976,0.9924,451,355.0000,324.3509,0.7253,0.7871,0.7939,0.7534,0.8294,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Volkswagen,4122,1.0000,752,594.0000,542.7615,0.7253,0.7899,0.7938,0.7631,0.8215,worse
+"Bancos, Financeiras e Administradoras de Cartão",Itaú Unibanco Crédito Imobiliário,877,0.9886,243,189.0000,174.2852,0.7253,0.7778,0.7866,0.7296,0.8348,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Pan,23371,0.9961,5514,4291.0000,3968.5246,0.7253,0.7782,0.7843,0.7730,0.7951,worse
+"Bancos, Financeiras e Administradoras de Cartão",InfinitePay,2621,0.9985,793,631.0000,584.1282,0.7253,0.7957,0.7835,0.7545,0.8097,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco C6 Consignado (Banco Ficsa),7978,0.9783,2208,1723.0000,1602.5368,0.7253,0.7803,0.7798,0.7621,0.7966,worse
+"Bancos, Financeiras e Administradoras de Cartão",Parati Financeira,2981,1.0000,922,719.0000,671.1954,0.7253,0.7798,0.7770,0.7492,0.8024,worse
+"Bancos, Financeiras e Administradoras de Cartão",Crefaz,2088,0.9679,468,358.0000,335.1585,0.7253,0.7650,0.7748,0.7338,0.8114,worse
+"Bancos, Financeiras e Administradoras de Cartão",BMP Money Plus,1920,0.9734,535,418.0000,393.1539,0.7253,0.7813,0.7712,0.7347,0.8037,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Master (antigo Banco Máxima),30163,0.4673,7054,5134.0000,4863.2668,0.7253,0.7278,0.7657,0.7546,0.7765,worse
+"Bancos, Financeiras e Administradoras de Cartão",Nubank,132587,1.0000,31861,25364.0000,24032.8133,0.7253,0.7961,0.7655,0.7612,0.7697,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Bradesco,69114,1.0000,16163,12370.0000,11759.1538,0.7253,0.7653,0.7630,0.7564,0.7695,worse
+"Bancos, Financeiras e Administradoras de Cartão",Itauleasing,3534,0.9969,635,479.0000,458.3385,0.7253,0.7543,0.7580,0.7229,0.7901,same
+"Bancos, Financeiras e Administradoras de Cartão",Hipercard,894,0.9989,203,158.0000,151.2567,0.7253,0.7783,0.7577,0.6973,0.8080,same
+"Bancos, Financeiras e Administradoras de Cartão",DMCard,1247,0.9944,426,328.0000,315.1062,0.7253,0.7700,0.7550,0.7136,0.7917,same
+"Bancos, Financeiras e Administradoras de Cartão",Cresol,1000,1.0000,201,154.0000,148.0250,0.7253,0.7662,0.7546,0.6924,0.8070,same
+"Bancos, Financeiras e Administradoras de Cartão",Banco do Nordeste,1357,0.9993,300,223.0000,214.4208,0.7253,0.7433,0.7543,0.7013,0.8012,same
+"Bancos, Financeiras e Administradoras de Cartão",Losango,1267,1.0000,213,161.0000,155.5945,0.7253,0.7559,0.7505,0.6891,0.8030,same
+"Bancos, Financeiras e Administradoras de Cartão",Banco Itaú Unibanco,48295,0.9975,13416,10244.0000,9905.7720,0.7253,0.7636,0.7501,0.7430,0.7571,worse
+"Bancos, Financeiras e Administradoras de Cartão",Banco Safra,8744,0.9966,1837,1359.0000,1316.8522,0.7253,0.7398,0.7485,0.7277,0.7683,worse
+"Bancos, Financeiras e Administradoras de Cartão",Bradesco Financiamentos,6055,1.0000,1034,753.0000,732.6831,0.7253,0.7282,0.7454,0.7169,0.7723,same
+"Bancos, Financeiras e Administradoras de Cartão",Credicard,875,0.9977,212,165.0000,160.7286,0.7253,0.7783,0.7446,0.6866,0.7931,same
+"Bancos, Financeiras e Administradoras de Cartão",Picpay Instituição de Pagamento S/A,23241,0.9967,6096,4654.0000,4535.8864,0.7253,0.7635,0.7442,0.7337,0.7544,worse
+"Bancos, Financeiras e Administradoras de Cartão",Crefisa,11868,0.9994,2994,2201.0000,2156.5534,0.7253,0.7351,0.7403,0.7241,0.7559,same
+"Bancos, Financeiras e Administradoras de Cartão",Banestes,873,0.9885,273,203.0000,199.0422,0.7253,0.7436,0.7397,0.6851,0.7877,same
+"Bancos, Financeiras e Administradoras de Cartão",Luizacred,4238,0.9972,1044,776.0000,768.0948,0.7253,0.7433,0.7328,0.7058,0.7580,same
+"Bancos, Financeiras e Administradoras de Cartão",BrasilCard,12363,0.9867,3414,2604.0000,2581.4115,0.7253,0.7627,0.7317,0.7177,0.7451,same
+"Bancos, Financeiras e Administradoras de Cartão",Stellantis Financiamentos (Antigo Banco PSA),1441,0.9785,276,195.0000,193.6648,0.7253,0.7065,0.7303,0.6722,0.7826,same
+"Bancos, Financeiras e Administradoras de Cartão",Creditas,3846,0.9987,751,549.0000,548.0601,0.7253,0.7310,0.7266,0.6939,0.7569,same
+"Bancos, Financeiras e Administradoras de Cartão",Bradesco Cartões,22209,0.9997,5640,4230.0000,4225.8269,0.7253,0.7500,0.7260,0.7149,0.7368,same
+"Bancos, Financeiras e Administradoras de Cartão",BRBCard,1246,0.9430,427,313.0000,314.5824,0.7253,0.7330,0.7217,0.6785,0.7608,same
+"Bancos, Financeiras e Administradoras de Cartão",Porto Seguro Cartões e Financiamentos,9055,0.8526,2907,2148.0000,2167.8246,0.7253,0.7389,0.7187,0.7029,0.7339,same
+"Bancos, Financeiras e Administradoras de Cartão",Banrisul,5846,0.9995,1176,853.0000,862.7097,0.7253,0.7253,0.7172,0.6912,0.7416,same
+"Bancos, Financeiras e Administradoras de Cartão",Banco BTG Pactual,3434,0.9872,959,685.0000,693.0097,0.7253,0.7143,0.7169,0.6874,0.7447,same
+"Bancos, Financeiras e Administradoras de Cartão",ShopeePay,4051,0.9919,1315,930.0000,945.0450,0.7253,0.7072,0.7138,0.6884,0.7380,same
+"Bancos, Financeiras e Administradoras de Cartão",Banco Digimais,2500,0.9940,608,421.0000,428.1933,0.7253,0.6924,0.7131,0.6742,0.7496,same
+"Bancos, Financeiras e Administradoras de Cartão",Cartões Itaú (atual Banco Itaú Unibanco),2288,0.9956,421,310.0000,319.0798,0.7253,0.7363,0.7047,0.6625,0.7428,same
+"Bancos, Financeiras e Administradoras de Cartão",Sicredi,6377,0.9994,1378,968.0000,1006.6746,0.7253,0.7025,0.6975,0.6730,0.7208,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Inter (Banco Intermedium),21119,0.9995,5306,3692.0000,3844.2261,0.7253,0.6958,0.6966,0.6841,0.7088,better
+"Bancos, Financeiras e Administradoras de Cartão",Itaú Unibanco Consignado,7691,0.9988,1849,1279.0000,1333.8079,0.7253,0.6917,0.6955,0.6740,0.7163,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco do Brasil,83512,1.0000,20880,14687.0000,15322.3733,0.7253,0.7034,0.6952,0.6891,0.7013,better
+"Bancos, Financeiras e Administradoras de Cartão",Credz,929,1.0000,282,202.0000,214.0049,0.7253,0.7163,0.6846,0.6318,0.7319,same
+"Bancos, Financeiras e Administradoras de Cartão",Banco Next,1792,0.9916,472,310.0000,330.7533,0.7253,0.6568,0.6798,0.6343,0.7227,better
+"Bancos, Financeiras e Administradoras de Cartão",Omni Banco(Antiga Omni Financeira),1794,1.0000,313,210.0000,224.7360,0.7253,0.6709,0.6778,0.6234,0.7280,same
+"Bancos, Financeiras e Administradoras de Cartão",Cartões Itaú,14508,0.9994,4253,2919.0000,3157.4187,0.7253,0.6863,0.6706,0.6568,0.6840,better
+"Bancos, Financeiras e Administradoras de Cartão",FUTURO SOCIEDADE DE CRÉDITO (Antiga Eagle Sociedade de Crédito Direto),636,0.9292,227,150.0000,162.3512,0.7253,0.6608,0.6701,0.6054,0.7294,same
+"Bancos, Financeiras e Administradoras de Cartão",Senff,2175,0.9522,571,389.0000,424.2747,0.7253,0.6813,0.6650,0.6266,0.7010,better
+"Bancos, Financeiras e Administradoras de Cartão",Omni Financeira,1506,1.0000,245,159.0000,173.4582,0.7253,0.6490,0.6649,0.6017,0.7233,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Agibank (Agiplan),15119,0.9997,4057,2323.0000,2537.5108,0.7253,0.5726,0.6640,0.6463,0.6816,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Honda,1852,1.0000,317,198.0000,217.5858,0.7253,0.6246,0.6600,0.6024,0.7145,better
+"Bancos, Financeiras e Administradoras de Cartão",NEON Financeira,7748,1.0000,1747,1145.0000,1266.0181,0.7253,0.6554,0.6560,0.6334,0.6779,better
+"Bancos, Financeiras e Administradoras de Cartão",C6 Bank,13692,0.9896,3433,2227.0000,2481.8538,0.7253,0.6487,0.6508,0.6347,0.6667,better
+"Bancos, Financeiras e Administradoras de Cartão",Caixa Econômica Federal,57230,1.0000,14501,9283.0000,10363.6666,0.7253,0.6402,0.6497,0.6417,0.6576,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco BV (antigo Banco Votorantim),7745,0.9924,2090,1321.0000,1487.5464,0.7253,0.6321,0.6441,0.6228,0.6649,better
+"Bancos, Financeiras e Administradoras de Cartão",Cartões Renner (Realize CFI),8952,0.9679,2160,1386.0000,1574.4382,0.7253,0.6417,0.6385,0.6182,0.6584,better
+"Bancos, Financeiras e Administradoras de Cartão",Bradescard,8851,1.0000,2247,1438.0000,1637.9450,0.7253,0.6400,0.6368,0.6168,0.6563,better
+"Bancos, Financeiras e Administradoras de Cartão",Cartões Itaú (atual Itaú Unibanco Holding S.A),3242,0.9991,844,549.0000,634.3830,0.7253,0.6505,0.6277,0.5961,0.6580,better
+"Bancos, Financeiras e Administradoras de Cartão",Paraná Banco,2337,0.9884,441,262.0000,302.7802,0.7253,0.5941,0.6276,0.5786,0.6750,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Daycoval,10243,0.9974,2075,1250.0000,1447.3585,0.7253,0.6024,0.6264,0.6043,0.6481,better
+"Bancos, Financeiras e Administradoras de Cartão",Ágil,3884,0.9820,1011,656.0000,765.1117,0.7253,0.6489,0.6219,0.5932,0.6495,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Yamaha,993,1.0000,217,133.0000,155.5957,0.7253,0.6129,0.6200,0.5530,0.6830,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco XP,1305,0.9686,390,237.0000,277.4589,0.7253,0.6077,0.6196,0.5693,0.6677,better
+"Bancos, Financeiras e Administradoras de Cartão",Afinz (Sorocred),2271,0.9797,516,328.0000,387.2432,0.7253,0.6357,0.6144,0.5734,0.6534,better
+"Bancos, Financeiras e Administradoras de Cartão",Midway (Riachuelo),11225,0.9999,2445,1513.0000,1786.8651,0.7253,0.6188,0.6142,0.5949,0.6331,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Digio,9846,0.9998,1967,1167.0000,1378.6644,0.7253,0.5933,0.6140,0.5913,0.6362,better
+"Bancos, Financeiras e Administradoras de Cartão",Ourocard,2032,1.0000,630,386.0000,463.9240,0.7253,0.6127,0.6035,0.5655,0.6402,better
+"Bancos, Financeiras e Administradoras de Cartão",Viacredi,1106,0.9991,212,130.0000,156.2520,0.7253,0.6132,0.6035,0.5375,0.6654,better
+"Bancos, Financeiras e Administradoras de Cartão",Pefisa,2765,0.9967,871,521.0000,627.3205,0.7253,0.5982,0.6024,0.5692,0.6347,better
+"Bancos, Financeiras e Administradoras de Cartão",Cartão Carrefour,9590,0.9994,2198,1356.0000,1633.2022,0.7253,0.6169,0.6022,0.5822,0.6218,better
+"Bancos, Financeiras e Administradoras de Cartão",Zippi,985,0.9766,278,175.0000,215.4300,0.7253,0.6295,0.5892,0.5347,0.6403,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Bmg,9403,0.9999,2704,1399.0000,1767.0284,0.7253,0.5174,0.5743,0.5533,0.5951,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Mercantil do Brasil,17190,0.9895,5018,2362.0000,3035.2006,0.7253,0.4707,0.5644,0.5479,0.5810,better
+"Bancos, Financeiras e Administradoras de Cartão",Pernambucanas Cartões,2928,0.9945,907,508.0000,665.7356,0.7253,0.5601,0.5535,0.5214,0.5851,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Inbursa,1117,0.9955,285,150.0000,197.0400,0.7253,0.5263,0.5522,0.4914,0.6122,better
+"Bancos, Financeiras e Administradoras de Cartão",Cartão Atacadão,3246,0.9994,795,449.0000,591.3075,0.7253,0.5648,0.5508,0.5169,0.5840,better
+"Bancos, Financeiras e Administradoras de Cartão",Banco Sofisa,449,0.9733,202,90.0000,141.1053,0.7253,0.4455,0.4626,0.3932,0.5342,better
+"Bancos, Financeiras e Administradoras de Cartão",C&A Pay,1045,0.9885,310,140.0000,221.2201,0.7253,0.4516,0.4590,0.4037,0.5156,better
+"Bancos, Financeiras e Administradoras de Cartão",Credsystem,4389,0.9984,1221,529.0000,925.6169,0.7253,0.4333,0.4145,0.3882,0.4413,better
+Cartões de Descontos,Cartão de Todos,3182,0.5163,800,290.0000,289.1892,0.3619,0.3625,0.3630,0.3303,0.3969,same
+Comércio Eletrônico,LG Electronics - Loja Online,1011,0.9862,580,488.0000,309.2600,0.5521,0.8414,0.8712,0.8381,0.8996,worse
+Comércio Eletrônico,Privalia,1444,0.0000,396,299.0000,204.5009,0.5521,0.7551,0.8072,0.7595,0.8498,worse
+Comércio Eletrônico,Samsung - Loja Online,3642,0.9742,1798,1385.0000,1010.8311,0.5521,0.7703,0.7565,0.7368,0.7750,worse
+Comércio Eletrônico,Enjoei,3487,0.4442,1045,745.0000,553.4008,0.5521,0.7129,0.7433,0.7139,0.7710,worse
+Comércio Eletrônico,Shopee Brasil,26718,0.9599,9356,6275.0000,5331.1102,0.5521,0.6707,0.6499,0.6406,0.6590,worse
+Comércio Eletrônico,Tok&Stok - Loja Online,699,0.9928,243,136.0000,122.4073,0.5521,0.5597,0.6134,0.5445,0.6803,same
+Comércio Eletrônico,Amazon.com.br,27283,0.9395,12270,6500.0000,6857.8570,0.5521,0.5297,0.5233,0.5146,0.5320,better
+Comércio Eletrônico,Casasbahia.com,13510,0.9996,4918,2381.0000,2583.9301,0.5521,0.4841,0.5087,0.4941,0.5234,better
+Comércio Eletrônico,KaBuM!,1737,0.5861,720,366.0000,409.6414,0.5521,0.5083,0.4933,0.4579,0.5286,better
+Comércio Eletrônico,Loja Brastemp,650,0.5862,273,136.0000,153.8537,0.5521,0.4982,0.4880,0.4304,0.5458,better
+Comércio Eletrônico,Pontofrio.com,600,1.0000,224,104.0000,119.1480,0.5521,0.4643,0.4819,0.4153,0.5498,better
+Comércio Eletrônico,Magazine Luiza - Loja Online,11020,0.6917,3839,1717.0000,2090.6295,0.5521,0.4473,0.4534,0.4376,0.4694,better
+Comércio Eletrônico,Dafiti,822,0.9976,319,136.0000,168.8444,0.5521,0.4263,0.4447,0.3893,0.5019,better
+Comércio Eletrônico,MadeiraMadeira,1669,0.9826,635,277.0000,351.9171,0.5521,0.4362,0.4346,0.3966,0.4733,better
+Comércio Eletrônico,Riachuelo - Loja Online,894,1.0000,307,107.0000,157.9030,0.5521,0.3485,0.3741,0.3192,0.4330,better
+Comércio Eletrônico,Carrefour.com,1944,0.9496,896,300.0000,489.4477,0.5521,0.3348,0.3384,0.3079,0.3703,better
+Comércio Eletrônico,Netshoes,3234,0.9879,1165,285.0000,606.1447,0.5521,0.2446,0.2596,0.2343,0.2866,better
+Comércio Eletrônico,Petlove,683,1.0000,333,41.0000,173.4968,0.5521,0.1231,0.1305,0.0976,0.1725,better
+"Construtoras, Incorporadoras e Imobiliárias",MRV Engenharia,2365,0.9987,730,606.0000,548.0593,0.7223,0.8301,0.7987,0.7708,0.8232,worse
+"Construtoras, Incorporadoras e Imobiliárias",Direcional Engenharia,902,0.9213,353,283.0000,259.3541,0.7223,0.8017,0.7882,0.7442,0.8258,worse
+"Construtoras, Incorporadoras e Imobiliárias",QuintoAndar,3909,0.9760,1549,1010.0000,1086.3779,0.7223,0.6520,0.6716,0.6468,0.6956,better
+Corretoras e Distribuidoras de Títulos e Investimentos,XP Investimentos,1120,0.9821,349,226.0000,223.3348,0.6394,0.6476,0.6471,0.5956,0.6953,same
+Distribuidoras de Combustíveis / Gás,Comgás - Companhia de Gás de São Paulo,978,0.9652,324,215.0000,194.6727,0.5609,0.6636,0.6195,0.5699,0.6655,worse
+Distribuidoras de Combustíveis / Gás,Ultragaz,763,0.8571,247,146.0000,145.3287,0.5609,0.5911,0.5635,0.5042,0.6202,same
+Editoras e Veículos de Imprensa,Panini,3144,0.5165,1167,622.0000,620.1282,0.5256,0.5330,0.5272,0.4988,0.5553,same
+"Empresas de Apostas, Loterias e Promoções Comerciais",SUPERBET,776,0.9987,275,229.0000,206.8373,0.7502,0.8327,0.8306,0.7821,0.8700,worse
+"Empresas de Apostas, Loterias e Promoções Comerciais",Betano,964,1.0000,335,237.0000,249.8756,0.7502,0.7075,0.7116,0.6604,0.7580,same
+"Empresas de Apostas, Loterias e Promoções Comerciais",bet365,642,0.9953,224,152.0000,166.0666,0.7502,0.6786,0.6867,0.6222,0.7451,better
+Empresas de Intermediação de Serviços / Negócios,99App,3948,0.9802,1352,1041.0000,733.7812,0.4208,0.7700,0.5970,0.5790,0.6137,worse
+Empresas de Intermediação de Serviços / Negócios,iFood,21621,0.9943,8036,4732.0000,3476.8556,0.4208,0.5889,0.5727,0.5622,0.5831,worse
+Empresas de Intermediação de Serviços / Negócios,Rappi,762,0.9567,295,161.0000,132.5904,0.4208,0.5458,0.5109,0.4575,0.5632,worse
+Empresas de Intermediação de Serviços / Negócios,OLX,683,1.0000,306,232.0000,193.3460,0.4208,0.7582,0.5049,0.4709,0.5346,worse
+Empresas de Intermediação de Serviços / Negócios,Uber,14768,0.8768,6412,3478.0000,3309.4481,0.4208,0.5424,0.4422,0.4323,0.4521,worse
+Empresas de Intermediação de Serviços / Negócios,99Food,6384,0.9588,2252,934.0000,967.0062,0.4208,0.4147,0.4064,0.3866,0.4265,same
+Empresas de Intermediação de Serviços / Negócios,Hotmart,731,0.9945,250,122.0000,128.4625,0.4208,0.4880,0.3996,0.3494,0.4501,same
+Empresas de Intermediação de Serviços / Negócios,Mercado Livre,59992,0.9996,27163,8562.0000,10337.0859,0.4208,0.3152,0.3485,0.3424,0.3547,better
+Empresas de Intermediação de Serviços / Negócios,Total Pass,982,0.9664,262,106.0000,154.5646,0.4208,0.4046,0.2886,0.2475,0.3316,better
+Empresas de Pagamento Eletrônico,Ebanx,1046,0.0000,252,234.0000,157.3845,0.6461,0.9286,0.9606,0.9206,0.9873,worse
+Empresas de Pagamento Eletrônico,RecargaPay,3368,0.9647,1088,784.0000,669.3367,0.6461,0.7206,0.7568,0.7280,0.7839,worse
+Empresas de Pagamento Eletrônico,Koin,1134,0.9938,403,290.0000,253.0680,0.6461,0.7196,0.7404,0.6933,0.7832,worse
+Empresas de Pagamento Eletrônico,PagBank (Antiga PagSeguro),6023,0.9998,1739,1221.0000,1078.8625,0.6461,0.7021,0.7312,0.7084,0.7531,worse
+Empresas de Pagamento Eletrônico,99Pay,4472,0.9942,1298,955.0000,848.0813,0.6461,0.7357,0.7275,0.7032,0.7506,worse
+Empresas de Pagamento Eletrônico,PicPay,11138,0.9963,2465,1764.0000,1622.4359,0.6461,0.7156,0.7025,0.6847,0.7196,worse
+Empresas de Pagamento Eletrônico,OLX Pay,1597,0.9981,757,487.0000,478.9301,0.6461,0.6433,0.6570,0.6215,0.6910,same
+Empresas de Pagamento Eletrônico,Mercado Pago,39059,0.9962,10940,7275.0000,7404.5869,0.6461,0.6650,0.6348,0.6263,0.6432,better
+Empresas de Pagamento Eletrônico,Sem Parar,8641,0.9999,2741,1273.0000,1561.2896,0.6461,0.4644,0.5268,0.5057,0.5480,better
+Empresas de Pagamento Eletrônico,Alelo - Veloe - Pede Pronto,568,1.0000,206,87.0000,121.4314,0.6461,0.4223,0.4629,0.3912,0.5377,better
+Empresas de Recuperação de Crédito,Recovery do Brasil Consultoria,43513,0.9990,8186,7097.0000,6418.3977,0.7941,0.8670,0.8781,0.8705,0.8854,worse
+Empresas de Recuperação de Crédito,Ipanema,50410,0.9952,11665,10332.0000,9485.9022,0.7941,0.8857,0.8650,0.8592,0.8705,worse
+Empresas de Recuperação de Crédito,Itapeva Recuperação de Créditos,14018,0.8164,2642,2221.0000,2072.8805,0.7941,0.8407,0.8509,0.8363,0.8645,worse
+Empresas de Recuperação de Crédito,ARC4,4117,0.8839,1118,803.0000,882.8203,0.7941,0.7182,0.7223,0.6951,0.7481,better
+Empresas de Recuperação de Crédito,Ativos S.A,26683,0.9978,7371,4622.0000,5765.5840,0.7941,0.6271,0.6366,0.6254,0.6478,better
+Empresas de Recuperação de Crédito,MGW Ativos,881,0.7866,242,149.0000,189.1654,0.7941,0.6157,0.6255,0.5619,0.6855,better
+Empresas de Recuperação de Crédito,Crediativos,3681,0.7153,807,408.0000,632.6766,0.7941,0.5056,0.5121,0.4772,0.5470,better
+Empresas de Recuperação de Crédito,Atlântico Fundo de Investimento,1998,0.8173,536,241.0000,419.6322,0.7941,0.4496,0.4561,0.4139,0.4990,better
+Empresas de Serviços Postais e Logística,Jadlog,1886,0.0281,458,361.0000,293.4414,0.6098,0.7882,0.7502,0.7124,0.7835,worse
+Empresas de Serviços Postais e Logística,Lalamove,713,0.9509,258,206.0000,198.7653,0.6098,0.7984,0.6320,0.5899,0.6672,same
+Empresas de Serviços Postais e Logística,Correios,9234,0.9864,3261,1867.0000,1934.3313,0.6098,0.5725,0.5886,0.5711,0.6059,better
+Energia Elétrica,Neoenergia Brasília,5160,0.9988,2084,1514.0000,980.2415,0.3871,0.7265,0.5978,0.5817,0.6132,worse
+Energia Elétrica,Energisa Mato Grosso,1181,0.9949,322,213.0000,155.0860,0.3871,0.6615,0.5316,0.4888,0.5714,worse
+Energia Elétrica,Celesc,1611,0.9988,507,305.0000,250.5822,0.3871,0.6016,0.4711,0.4373,0.5038,worse
+Energia Elétrica,EDP São Paulo,2057,1.0000,964,294.0000,242.4005,0.3871,0.3050,0.4695,0.4260,0.5153,worse
+Energia Elétrica,RGE - Rio Grande Energia,2108,0.9715,540,287.0000,251.3614,0.3871,0.5315,0.4419,0.4069,0.4766,worse
+Energia Elétrica,Enel Distribuição São Paulo (Eletropaulo),19083,0.9999,8067,2964.0000,2597.8433,0.3871,0.3674,0.4416,0.4290,0.4543,worse
+Energia Elétrica,CPFL Piratininga,1461,0.9740,514,257.0000,245.3493,0.3871,0.5000,0.4054,0.3705,0.4404,same
+Energia Elétrica,Equatorial Piauí,974,0.9990,388,187.0000,182.5501,0.3871,0.4820,0.3965,0.3559,0.4373,same
+Energia Elétrica,Equatorial Maranhão (CEMAR),1566,0.9994,637,264.0000,259.0837,0.3871,0.4144,0.3944,0.3586,0.4312,same
+Energia Elétrica,Neoenergia Cosern,984,1.0000,356,158.0000,160.1346,0.3871,0.4438,0.3819,0.3382,0.4266,same
+Energia Elétrica,CPFL Paulista,2450,0.9767,878,365.0000,372.3729,0.3871,0.4157,0.3794,0.3500,0.4094,same
+Energia Elétrica,Neoenergia Coelba,4220,0.9979,1636,662.0000,689.9059,0.3871,0.4046,0.3714,0.3498,0.3934,same
+Energia Elétrica,Equatorial Goiás,1532,0.9993,704,232.0000,246.5062,0.3871,0.3295,0.3643,0.3270,0.4036,same
+Energia Elétrica,EDP Espírito Santo,1796,1.0000,1210,193.0000,205.8673,0.3871,0.1595,0.3629,0.3184,0.4122,same
+Energia Elétrica,Enel Distribuição Rio (Ampla),4045,0.9988,1730,629.0000,709.6429,0.3871,0.3636,0.3431,0.3220,0.3647,better
+Energia Elétrica,Energisa Paraíba,469,0.9872,201,70.0000,79.9956,0.3871,0.3483,0.3387,0.2780,0.4050,same
+Energia Elétrica,CEEE Distribuição,1608,1.0000,573,220.0000,252.2621,0.3871,0.3839,0.3376,0.3033,0.3731,better
+Energia Elétrica,Energisa Mato Grosso do Sul,861,0.9837,354,134.0000,154.7667,0.3871,0.3785,0.3351,0.2918,0.3808,better
+Energia Elétrica,Neoenergia Pernambuco,2742,0.9982,1065,324.0000,377.7873,0.3871,0.3042,0.3320,0.3026,0.3628,better
+Energia Elétrica,Equatorial Pará (CELPA),1607,0.9981,698,282.0000,333.8352,0.3871,0.4040,0.3270,0.2980,0.3568,better
+Energia Elétrica,Neoenergia Elektro,1314,0.9985,575,189.0000,227.7483,0.3871,0.3287,0.3212,0.2849,0.3597,better
+Energia Elétrica,Cemig,4046,0.9567,1742,619.0000,750.4631,0.3871,0.3553,0.3193,0.2994,0.3397,better
+Energia Elétrica,Copel - Companhia Paranaense de Energia,2456,1.0000,1010,280.0000,379.1183,0.3871,0.2772,0.2859,0.2583,0.3152,better
+Energia Elétrica,Enel Distribuição Ceará (Coelce),2758,1.0000,1271,324.0000,521.7918,0.3871,0.2549,0.2403,0.2185,0.2636,better
+Energia Elétrica,Light,4743,1.0000,1675,472.0000,780.0803,0.3871,0.2818,0.2342,0.2167,0.2525,better
+Energia Elétrica,Equatorial Alagoas,422,1.0000,261,60.0000,118.6983,0.3871,0.2299,0.1957,0.1557,0.2422,better
+Entretenimento,TicketMaster Brasil,1541,1.0000,433,314.0000,256.1121,0.5360,0.7252,0.6571,0.6174,0.6933,worse
+Entretenimento,Eventim Brasil,1166,0.9674,419,205.0000,198.8142,0.5360,0.4893,0.5527,0.4990,0.6066,same
+Estabelecimentos de Ensino,Universidade Anhembi Morumbi,716,0.9595,218,178.0000,156.3266,0.7058,0.8165,0.8036,0.7478,0.8486,worse
+Estabelecimentos de Ensino,Faculdade Anhanguera,10399,0.8173,3270,2598.0000,2327.9222,0.7058,0.7945,0.7876,0.7736,0.8010,worse
+Estabelecimentos de Ensino,Faculdade Unopar,2828,0.8426,786,591.0000,559.9369,0.7058,0.7519,0.7449,0.7138,0.7736,worse
+Estabelecimentos de Ensino,Centro Universitário FMU,1020,0.8471,307,201.0000,213.3586,0.7058,0.6547,0.6649,0.6092,0.7167,same
+Estabelecimentos de Ensino,Universidade Estácio de Sá,6980,0.9917,2155,1331.0000,1508.2251,0.7058,0.6176,0.6228,0.6019,0.6433,better
+Estabelecimentos de Ensino,Centro Universitário Unifatecie,1282,0.9899,650,312.0000,448.3237,0.7058,0.4800,0.4912,0.4521,0.5305,better
+"Fabricantes - Eletroeletrônicos,  Produtos de Telefonia e Informática",Apple,5278,1.0000,2067,1914.0000,1755.9523,0.8332,0.9260,0.9082,0.8964,0.9185,worse
+"Fabricantes - Eletroeletrônicos,  Produtos de Telefonia e Informática",Asus,466,0.6524,213,184.0000,174.9506,0.8332,0.8638,0.8763,0.8230,0.9166,same
+"Fabricantes - Eletroeletrônicos,  Produtos de Telefonia e Informática",Motorola,1227,0.9861,590,499.0000,477.0771,0.8332,0.8458,0.8715,0.8392,0.8992,worse
+"Fabricantes - Eletroeletrônicos,  Produtos de Telefonia e Informática",LG Electronics,1717,0.9831,858,745.0000,714.1172,0.8332,0.8683,0.8693,0.8450,0.8903,worse
+"Fabricantes - Eletroeletrônicos,  Produtos de Telefonia e Informática",Samsung,19234,0.9992,8568,7334.0000,7161.3240,0.8332,0.8560,0.8533,0.8458,0.8606,worse
+"Fabricantes - Eletroeletrônicos,  Produtos de Telefonia e Informática",TCL SEMP,759,0.9618,293,238.0000,243.7033,0.8332,0.8123,0.8137,0.7650,0.8544,same
+"Fabricantes - Eletroeletrônicos,  Produtos de Telefonia e Informática",Multilaser,514,0.9572,219,132.0000,176.2287,0.8332,0.6027,0.6241,0.5557,0.6888,better
+"Fabricantes - Eletroeletrônicos,  Produtos de Telefonia e Informática",Dell,681,0.9721,311,143.0000,251.8510,0.8332,0.4598,0.4731,0.4170,0.5303,better
+Fabricantes - Eletroportáteis e Artigos de Uso Doméstico e Pessoal,Philco,2599,0.9677,965,607.0000,564.3840,0.5923,0.6290,0.6370,0.6057,0.6673,worse
+Fabricantes - Eletroportáteis e Artigos de Uso Doméstico e Pessoal,Britânia,810,0.9654,322,163.0000,187.8439,0.5923,0.5062,0.5140,0.4588,0.5690,better
+Fabricantes - Linha Branca,Brastemp,1732,0.5462,624,534.0000,465.8078,0.7061,0.8558,0.8095,0.7814,0.8335,worse
+Fabricantes - Linha Branca,Consul,1021,0.4927,342,283.0000,255.2293,0.7061,0.8275,0.7830,0.7417,0.8174,worse
+Fabricantes - Linha Branca,Midea Carrier,2442,0.9926,1133,861.0000,819.0911,0.7061,0.7599,0.7423,0.7172,0.7657,worse
+Fabricantes - Linha Branca,Electrolux do Brasil ( Antiga Loja Electrolux),5276,0.9210,1886,1145.0000,1268.5147,0.7061,0.6071,0.6374,0.6140,0.6603,better
+Farmácias,Drogarias Pacheco,1627,0.9103,566,288.0000,235.0556,0.4405,0.5088,0.5397,0.4961,0.5832,worse
+Farmácias,Drogaria São Paulo,1724,0.9275,658,327.0000,278.0991,0.4405,0.4970,0.5180,0.4783,0.5577,worse
+Farmácias,Droga Raia,849,0.9929,370,137.0000,168.3275,0.4405,0.3703,0.3585,0.3124,0.4072,better
+Farmácias,Drogasil,1228,0.9959,562,202.0000,264.6014,0.4405,0.3594,0.3363,0.3002,0.3742,better
+"Material de Construção, Acabamento e Ferramentas",Leroy Merlin,1210,0.9975,567,292.0000,291.0392,0.5186,0.5150,0.5203,0.4788,0.5617,same
+"Montadoras, Concessionárias e Prestadores de Serviços Automotivos",Nissan,813,0.7651,360,309.0000,288.0963,0.8041,0.8583,0.8625,0.8224,0.8949,worse
+"Montadoras, Concessionárias e Prestadores de Serviços Automotivos",Chevrolet,1001,0.9750,395,345.0000,321.7387,0.8041,0.8734,0.8622,0.8263,0.8911,worse
+"Montadoras, Concessionárias e Prestadores de Serviços Automotivos",Hyundai Motor Brasil,534,0.9925,235,202.0000,189.9776,0.8041,0.8596,0.8550,0.8050,0.8934,worse
+"Montadoras, Concessionárias e Prestadores de Serviços Automotivos",Localiza Seminovos,826,0.2748,235,193.0000,190.6636,0.8041,0.8213,0.8140,0.7604,0.8573,same
+"Montadoras, Concessionárias e Prestadores de Serviços Automotivos",Volkswagen,1170,0.9179,491,382.0000,389.5731,0.8041,0.7780,0.7885,0.7491,0.8235,same
+"Montadoras, Concessionárias e Prestadores de Serviços Automotivos",Renault,682,0.9985,370,286.0000,292.7451,0.8041,0.7730,0.7856,0.7395,0.8260,same
+"Montadoras, Concessionárias e Prestadores de Serviços Automotivos",Moto Honda,569,1.0000,214,164.0000,172.8071,0.8041,0.7664,0.7631,0.7023,0.8146,same
+Operadoras de Planos de Saúde e Administradoras de Benefícios,NotreDame Intermédica,2325,0.8189,861,691.0000,543.6966,0.6144,0.8026,0.7808,0.7537,0.8053,worse
+Operadoras de Planos de Saúde e Administradoras de Benefícios,Unimed CNU,683,0.9488,229,174.0000,142.2996,0.6144,0.7598,0.7512,0.6926,0.8014,worse
+Operadoras de Planos de Saúde e Administradoras de Benefícios,SulAmérica Saúde,1964,0.9908,621,424.0000,394.0427,0.6144,0.6828,0.6611,0.6246,0.6953,worse
+Operadoras de Planos de Saúde e Administradoras de Benefícios,Qualicorp,1396,0.9907,496,296.0000,308.1924,0.6144,0.5968,0.5901,0.5468,0.6318,same
+Operadoras de Planos de Saúde e Administradoras de Benefícios,Porto Seguro Saúde e Odonto,534,0.9738,234,138.0000,147.2026,0.6144,0.5897,0.5760,0.5135,0.6356,same
+Operadoras de Planos de Saúde e Administradoras de Benefícios,Bradesco Saúde,2278,0.9451,777,431.0000,464.8327,0.6144,0.5547,0.5696,0.5336,0.6052,better
+Operadoras de Planos de Saúde e Administradoras de Benefícios,Amil,1959,0.9990,669,371.0000,416.0763,0.6144,0.5546,0.5478,0.5104,0.5846,better
+Operadoras de Planos de Saúde e Administradoras de Benefícios,Odontoprev,863,0.9977,268,138.0000,154.8669,0.6144,0.5149,0.5474,0.4841,0.6104,better
+Operadoras de Planos de Saúde e Administradoras de Benefícios,Porto.Pet,590,1.0000,250,49.0000,133.4656,0.6144,0.1960,0.2256,0.1744,0.2873,better
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Oi Fixo,4625,0.9998,983,561.0000,281.0575,0.3018,0.5707,0.6024,0.5695,0.6347,worse
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Algar Fixo,708,1.0000,249,125.0000,74.2629,0.3018,0.5020,0.5080,0.4456,0.5703,worse
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Brisanet Telecom,1532,1.0000,518,244.0000,155.4654,0.3018,0.4710,0.4737,0.4308,0.5169,worse
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",SKY,4617,0.9981,1469,596.0000,435.1262,0.3018,0.4057,0.4134,0.3881,0.4392,worse
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Ligga Telecom (antiga Copel Telecom),684,0.9927,243,88.0000,71.4476,0.3018,0.3621,0.3717,0.3123,0.4355,worse
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",NIO,7186,0.9996,2659,872.0000,745.7570,0.3018,0.3279,0.3529,0.3340,0.3723,worse
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Tim,32581,0.9921,11585,3976.0000,3493.7737,0.3018,0.3432,0.3435,0.3349,0.3522,worse
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Vivo - Telefônica,64928,0.9992,26080,7914.0000,8018.0807,0.3018,0.3035,0.2979,0.2924,0.3034,same
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Claro Fixo - Embratel,1570,1.0000,585,173.0000,176.4113,0.3018,0.2957,0.2960,0.2604,0.3342,same
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Giga Mais Fibra,1084,1.0000,397,105.0000,113.8793,0.3018,0.2645,0.2783,0.2352,0.3261,same
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Claro Residencial,22743,1.0000,9812,2475.0000,2891.0103,0.3018,0.2522,0.2584,0.2497,0.2673,better
+"Operadoras de Telecomunicações (Telefonia, Internet, TV por assinatura)",Claro Celular,29657,1.0000,11824,2778.0000,3590.9189,0.3018,0.2349,0.2335,0.2260,0.2412,better
+"Perfumaria, Cosméticos e Higiene Pessoal",O Boticário Revendedores,1472,0.9647,380,178.0000,193.2360,0.4142,0.4684,0.3816,0.3412,0.4225,same
+"Perfumaria, Cosméticos e Higiene Pessoal",O Boticário (Interbelle),1204,0.9385,508,177.0000,193.0492,0.4142,0.3484,0.3798,0.3360,0.4261,same
+"Perfumaria, Cosméticos e Higiene Pessoal",Natura,2440,0.9980,962,342.0000,389.2673,0.4142,0.3555,0.3639,0.3336,0.3954,better
+Programas de Fidelidade,Dotz,853,0.8171,347,228.0000,124.0522,0.3395,0.6571,0.6240,0.5752,0.6696,worse
+Programas de Fidelidade,Azul Fidelidade (Antiga Tudo Azul),3634,1.0000,1589,763.0000,645.3982,0.3395,0.4802,0.4014,0.3809,0.4219,worse
+Programas de Fidelidade,Latam Pass,2330,0.9987,1102,484.0000,426.4483,0.3395,0.4392,0.3853,0.3598,0.4112,worse
+Programas de Fidelidade,Smiles,8907,0.9999,4941,1257.0000,1400.1644,0.3395,0.2544,0.3048,0.2905,0.3196,better
+Programas de Fidelidade,Livelo,3686,1.0000,1753,565.0000,704.6558,0.3395,0.3223,0.2722,0.2541,0.2910,better
+Provedores de Conteúdo e Outros Serviços na Internet,Facebook / Instagram,114984,0.8651,42403,40631.0000,39898.7812,0.9152,0.9582,0.9320,0.9301,0.9338,worse
+Provedores de Conteúdo e Outros Serviços na Internet,Jusbrasil,1065,0.9033,376,288.0000,289.8431,0.9152,0.7660,0.9094,0.8556,0.9569,same
+Provedores de Conteúdo e Outros Serviços na Internet,Universo Online - UOL,1647,0.9933,573,364.0000,384.3979,0.9152,0.6353,0.8667,0.8118,0.9190,same
+Provedores de Conteúdo e Outros Serviços na Internet,Google,19799,0.9998,6250,4464.0000,4991.8366,0.9152,0.7142,0.8185,0.8055,0.8311,better
+Provedores de Conteúdo e Outros Serviços na Internet,Globoplay,669,0.9731,257,62.0000,156.4791,0.9152,0.2412,0.3626,0.2901,0.4466,better
+"Seguros, Capitalização e Previdência",Cardif Seguros e Garantias,2550,0.8992,573,501.0000,324.9434,0.5902,0.8743,0.9099,0.8791,0.9356,worse
+"Seguros, Capitalização e Previdência",Icatu Seguros,6241,0.9933,1238,977.0000,667.2432,0.5902,0.7892,0.8642,0.8383,0.8880,worse
+"Seguros, Capitalização e Previdência",Facta Seguradora,3332,0.9967,785,560.0000,432.5902,0.5902,0.7134,0.7640,0.7291,0.7967,worse
+"Seguros, Capitalização e Previdência",Itaú Seguros,9477,0.9989,2201,1575.0000,1281.8919,0.5902,0.7156,0.7251,0.7057,0.7438,worse
+"Seguros, Capitalização e Previdência",Zurich Santander Seguros,2604,0.9804,440,322.0000,270.2829,0.5902,0.7318,0.7031,0.6615,0.7408,worse
+"Seguros, Capitalização e Previdência",HDI Seguros (e Sompo Consumer),1489,0.9960,419,316.0000,269.2279,0.5902,0.7542,0.6927,0.6528,0.7283,worse
+"Seguros, Capitalização e Previdência",Caixa Residencial,1701,0.9959,600,421.0000,371.3456,0.5902,0.7017,0.6691,0.6331,0.7027,worse
+"Seguros, Capitalização e Previdência",Zurich Santander Vida e Previdência,1957,0.9918,378,246.0000,219.9411,0.5902,0.6508,0.6601,0.6100,0.7071,worse
+"Seguros, Capitalização e Previdência",Sabemi Seguradora,3607,0.9692,752,463.0000,415.6402,0.5902,0.6157,0.6574,0.6198,0.6938,worse
+"Seguros, Capitalização e Previdência",Yelum Seguros (antiga Liberty Seguros),1086,0.9926,378,287.0000,260.2095,0.5902,0.7593,0.6509,0.6119,0.6855,worse
+"Seguros, Capitalização e Previdência",Allianz Seguros,1543,0.9994,491,360.0000,336.3917,0.5902,0.7332,0.6316,0.5964,0.6636,worse
+"Seguros, Capitalização e Previdência",Caixa Vida e Previdência,5008,0.9958,1460,887.0000,833.4499,0.5902,0.6075,0.6281,0.6019,0.6537,worse
+"Seguros, Capitalização e Previdência",Suhai Seguradora,1573,0.9987,442,313.0000,310.9096,0.5902,0.7081,0.5942,0.5572,0.6281,same
+"Seguros, Capitalização e Previdência",Kovr Seguradora (antiga Invest Seguradora),8274,0.9488,1564,837.0000,858.7096,0.5902,0.5352,0.5753,0.5486,0.6017,same
+"Seguros, Capitalização e Previdência",Chubb Seguros,790,0.9962,275,167.0000,176.1031,0.5902,0.6073,0.5597,0.5055,0.6112,same
+"Seguros, Capitalização e Previdência",SulAmérica Seguros de Pessoas e Previdência,3030,0.9954,780,415.0000,438.6619,0.5902,0.5321,0.5583,0.5215,0.5948,same
+"Seguros, Capitalização e Previdência",Azul Seguros Cia de Seguros Gerais,723,0.9903,257,162.0000,173.9323,0.5902,0.6304,0.5497,0.4969,0.5991,same
+"Seguros, Capitalização e Previdência",Too Seguros (antiga PAN Seguros),5332,0.9996,733,377.0000,409.0840,0.5902,0.5143,0.5439,0.5057,0.5820,better
+"Seguros, Capitalização e Previdência",Brasilseg (BB Seguros),2279,0.9939,518,282.0000,306.9237,0.5902,0.5444,0.5423,0.4994,0.5845,better
+"Seguros, Capitalização e Previdência",Youse Seguradora,1109,1.0000,381,235.0000,256.6180,0.5902,0.6168,0.5405,0.4969,0.5820,better
+"Seguros, Capitalização e Previdência",Mapfre Seguros,1617,0.9759,460,270.0000,298.6626,0.5902,0.5870,0.5335,0.4922,0.5736,better
+"Seguros, Capitalização e Previdência",Porto Seguro Cia de Seguros Gerais,3651,0.9836,1009,552.0000,620.4308,0.5902,0.5471,0.5251,0.4955,0.5543,better
+"Seguros, Capitalização e Previdência",Bradesco Auto/RE,2222,0.9253,647,380.0000,432.5148,0.5902,0.5873,0.5185,0.4847,0.5515,better
+"Seguros, Capitalização e Previdência",Assurant Seguradora,9284,0.9989,2351,1136.0000,1294.9868,0.5902,0.4832,0.5177,0.4961,0.5394,better
+"Seguros, Capitalização e Previdência",Zurich Seguros,1855,1.0000,548,302.0000,357.4727,0.5902,0.5511,0.4986,0.4607,0.5358,better
+"Seguros, Capitalização e Previdência",Tokio Marine,1484,1.0000,447,236.0000,287.3313,0.5902,0.5280,0.4847,0.4422,0.5268,better
+"Seguros, Capitalização e Previdência",180 Seguros,1583,1.0000,246,107.0000,130.8200,0.5902,0.4350,0.4827,0.4156,0.5521,better
+"Seguros, Capitalização e Previdência",Metlife Seguros e Previdência Privada,4002,0.9988,1045,474.0000,590.0782,0.5902,0.4536,0.4741,0.4428,0.5058,better
+"Seguros, Capitalização e Previdência",Prudential do Brasil,1293,0.9961,328,148.0000,189.5695,0.5902,0.4512,0.4608,0.4067,0.5160,better
+"Seguros, Capitalização e Previdência",LTI Seguros,952,0.9884,421,213.0000,279.9742,0.5902,0.5059,0.4490,0.4068,0.4911,better
+"Seguros, Capitalização e Previdência",Bradesco Vida e Previdência,6763,0.9641,1466,588.0000,828.4656,0.5902,0.4011,0.4189,0.3930,0.4453,better
+"Seguros, Capitalização e Previdência",AIG Seguros,576,0.9358,231,102.0000,157.0637,0.5902,0.4416,0.3833,0.3290,0.4392,better
+"Seguros, Capitalização e Previdência",Iza Seguros,1385,1.0000,209,53.0000,111.2040,0.5902,0.2536,0.2813,0.2212,0.3512,better
+Serviços Esportivos,Smartfit,3163,0.9991,1256,602.0000,599.6322,0.4776,0.4793,0.4795,0.4520,0.5072,same
+Supermercados,Carrefour,601,0.9784,235,88.0000,92.9797,0.3805,0.3745,0.3601,0.3030,0.4211,same
+Supermercados,Atacadão,599,0.9983,261,94.0000,102.3659,0.3805,0.3602,0.3494,0.2952,0.4075,same
+Supermercados,Sam´s Club,410,0.9951,224,24.0000,66.4953,0.3805,0.1071,0.1373,0.0936,0.1980,better
+Transporte Aéreo,Flybondi,824,0.4903,283,273.0000,121.2031,0.4034,0.9647,0.9086,0.8818,0.9237,worse
+Transporte Aéreo,Iberia Lineas Aereas,1625,0.9858,667,585.0000,276.1840,0.4034,0.8771,0.8544,0.8280,0.8766,worse
+Transporte Aéreo,American Airlines,598,1.0000,207,197.0000,94.0885,0.4034,0.9517,0.8446,0.8106,0.8640,worse
+Transporte Aéreo,Italia Trasporto Aereo (ITA Airways),717,0.9596,331,291.0000,144.2257,0.4034,0.8792,0.8139,0.7773,0.8425,worse
+Transporte Aéreo,Air France,677,0.0266,245,216.0000,109.5444,0.4034,0.8816,0.7954,0.7535,0.8267,worse
+Transporte Aéreo,TAP Air Portugal,1507,1.0000,563,460.0000,234.6524,0.4034,0.8171,0.7908,0.7578,0.8196,worse
+Transporte Aéreo,Avianca - Voos internacionais,880,0.9955,324,273.0000,141.8309,0.4034,0.8426,0.7765,0.7362,0.8093,worse
+Transporte Aéreo,JetSMART Airlines - Chile,864,0.9884,348,272.0000,144.2605,0.4034,0.7816,0.7606,0.7155,0.7997,worse
+Transporte Aéreo,Aerolíneas Argentinas,558,0.9677,248,199.0000,107.2668,0.4034,0.8024,0.7484,0.6980,0.7901,worse
+Transporte Aéreo,Qatar Airways,486,1.0000,226,180.0000,97.6537,0.4034,0.7965,0.7436,0.6901,0.7877,worse
+Transporte Aéreo,Copa Airlines,752,0.9894,247,163.0000,108.4532,0.4034,0.6599,0.6063,0.5501,0.6579,worse
+Transporte Aéreo,Gol Linhas Aéreas,18946,0.9999,8197,4073.0000,3287.4218,0.4034,0.4969,0.4998,0.4889,0.5107,worse
+Transporte Aéreo,Latam Airlines (Tam),22878,0.9991,11516,3394.0000,4802.1367,0.4034,0.2947,0.2851,0.2771,0.2932,better
+Transporte Aéreo,Azul Linhas Aéreas,23631,1.0000,11132,2680.0000,4201.2044,0.4034,0.2407,0.2573,0.2489,0.2659,better
+Transporte Terrestre,MOTTU,1228,1.0000,434,380.0000,313.8474,0.6201,0.8756,0.7508,0.7213,0.7747,worse
+Transporte Terrestre,Buser Brasil,726,0.9959,394,89.0000,219.5267,0.6201,0.2259,0.2514,0.2085,0.3002,better
+Varejo,Novo Mundo,1566,0.9508,790,711.0000,510.5110,0.6364,0.9000,0.8864,0.8638,0.9051,worse
+Varejo,Pernambucanas,1049,0.9895,288,195.0000,180.8377,0.6364,0.6771,0.6863,0.6295,0.7383,same
+Varejo,Americanas,806,0.9628,307,201.0000,197.1799,0.6364,0.6547,0.6488,0.5945,0.6993,same
+Varejo,Casas Bahia,3009,0.9980,841,509.0000,528.5407,0.6364,0.6052,0.6129,0.5790,0.6458,same
+Varejo,Magazine Luiza - Loja Física,2027,0.8722,482,261.0000,299.2024,0.6364,0.5415,0.5552,0.5094,0.6003,better
+Varejo,WebContinental,547,0.9963,269,143.0000,169.4179,0.6364,0.5316,0.5372,0.4769,0.5966,better
+Varejo,Bemol,1342,0.9948,292,134.0000,190.9783,0.6364,0.4589,0.4466,0.3918,0.5023,better
+"Vestuário, Calçados e Acessórios",Centauro,2044,0.0000,554,450.0000,301.6259,0.5610,0.8123,0.8370,0.8013,0.8683,worse
+"Vestuário, Calçados e Acessórios",Adidas,1681,0.7180,662,480.0000,378.5850,0.5610,0.7251,0.7113,0.6768,0.7434,worse
+"Vestuário, Calçados e Acessórios",Lojas Renner,2855,0.8753,989,550.0000,501.2460,0.5610,0.5561,0.6156,0.5812,0.6496,worse
+"Vestuário, Calçados e Acessórios",Lojas Marisa,1503,0.9960,355,272.0000,259.7895,0.5610,0.7662,0.5874,0.5516,0.6189,same
+"Vestuário, Calçados e Acessórios",Puma,943,0.9830,376,200.0000,208.9132,0.5610,0.5319,0.5371,0.4861,0.5874,same
+"Vestuário, Calçados e Acessórios",C&A,2643,0.9992,971,250.0000,494.8745,0.5610,0.2575,0.2834,0.2542,0.3147,better
+"Viagens, Turismo e Hospedagem",123 Milhas,1160,1.0000,391,293.0000,254.9627,0.6506,0.7494,0.7476,0.7025,0.7879,worse
+"Viagens, Turismo e Hospedagem",Decolar.com,10088,0.9991,3719,2740.0000,2420.5591,0.6506,0.7368,0.7364,0.7220,0.7503,worse
+"Viagens, Turismo e Hospedagem",Booking.com,6920,0.9637,2697,1988.0000,1770.7280,0.6506,0.7371,0.7304,0.7136,0.7465,worse
+"Viagens, Turismo e Hospedagem",MaxMilhas,1694,1.0000,596,383.0000,387.0197,0.6506,0.6426,0.6438,0.6045,0.6813,same
+"Viagens, Turismo e Hospedagem",Airbnb,1838,0.9652,808,408.0000,536.1406,0.6506,0.5050,0.4951,0.4613,0.5288,better
+"Viagens, Turismo e Hospedagem",CVC Viagens,1104,1.0000,517,201.0000,333.6557,0.6506,0.3888,0.3919,0.3505,0.4350,better
+"Viagens, Turismo e Hospedagem",Hoteis.com,819,0.9915,421,144.0000,268.6506,0.6506,0.3420,0.3487,0.3042,0.3962,better
+"Viagens, Turismo e Hospedagem",Azul Viagens,1440,1.0000,639,202.0000,401.5528,0.6506,0.3161,0.3273,0.2912,0.3656,better
+Água e Saneamento,Águas do Rio,573,0.9564,244,185.0000,157.2883,0.6364,0.7582,0.7485,0.6918,0.7973,worse
+Água e Saneamento,Copasa - Companhia de Saneamento de Minas Gerais,607,1.0000,223,167.0000,142.1043,0.6364,0.7489,0.7479,0.6871,0.8002,worse
+Água e Saneamento,Sabesp,1694,0.9976,536,226.0000,334.0989,0.6364,0.4216,0.4305,0.3885,0.4736,better

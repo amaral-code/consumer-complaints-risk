@@ -1,0 +1,16 @@
+field,effect
+company_problem_rate,0.6245
+company,0.2817
+problem,0.1975
+subject,0.0993
+company_rate,0.0697
+channel,0.0624
+contacted_before,0.0609
+age,0.0448
+state,0.0382
+company_volume,0.0246
+problem_rate,0.0158
+segment,0.0152
+company_answered,0.0151
+sex,0.0101
+problem_group,0.0031

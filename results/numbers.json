@@ -1,0 +1,65 @@
+{
+  "complaints": 7862164,
+  "months": 36,
+  "last_month": "2026-11",
+  "change": {
+    "complaints_first": 1393756,
+    "complaints_last": 4278883,
+    "rate_first": 0.4558,
+    "rate_last": 0.623,
+    "change": 0.1672,
+    "same_companies": 0.1104,
+    "evaluated_last": 0.3059,
+    "unresolved_of_all_last": 0.1906,
+    "companies_compared": 593,
+    "coverage": 0.9307
+  },
+  "test": {
+    "model": {
+      "precision": 0.9398,
+      "captured": 0.1526,
+      "possible": 0.1624,
+      "auc": 0.7807,
+      "inside_precision": 0.7762,
+      "inside_base": 0.6215,
+      "inside_auc": 0.6452
+    },
+    "company_problem_rate": {
+      "precision": 0.9376,
+      "captured": 0.1522,
+      "possible": 0.1624,
+      "auc": 0.7733,
+      "inside_precision": 0.7487,
+      "inside_base": 0.6215,
+      "inside_auc": 0.624
+    },
+    "company_rate": {
+      "precision": 0.9226,
+      "captured": 0.1498,
+      "possible": 0.1624,
+      "auc": 0.744,
+      "inside_precision": 0.6181,
+      "inside_base": 0.6215,
+      "inside_auc": 0.5
+    }
+  },
+  "test_cases": 362231,
+  "base": 0.616,
+  "companies_inside": 74.0,
+  "speed": {
+    "raw_first_day": 0.6918,
+    "best_days": "5-7",
+    "best": 0.5972,
+    "slow": 0.6284,
+    "gain_pp": 3.121,
+    "slow_share": 0.3729,
+    "total_gain_pp": 1.1639
+  },
+  "top_three_problems": 0.2333,
+  "ranking": {
+    "companies": 336,
+    "worse": 128,
+    "same": 80,
+    "better": 128
+  }
+}
