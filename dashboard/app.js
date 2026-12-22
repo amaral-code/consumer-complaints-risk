@@ -48,8 +48,8 @@ const draw = {
     const ts = ticks(lo, hi);
     ts.forEach(t => svg.append($('line', { x1: L, x2: W - R, y1: Y(t), y2: Y(t), stroke: 'var(--grid)' }),
       $('text', { x: L - 8, y: Y(t) + 4, 'text-anchor': 'end' }, tickFmt(t, ts, f))));
-    const k = Math.max(1, Math.ceil(n / Math.floor((W - L) / 78)));
-    d.x.forEach((x, i) => i % k === 0 && svg.append($('text', { x: X(i), y: H - 6, 'text-anchor': i ? 'middle' : 'start' }, x)));
+    const k = Math.max(1, Math.ceil(n / Math.floor((W - L) / 104)));
+    d.x.forEach((x, i) => i % k === 0 && svg.append($('text', { x: X(i), y: H - 6, 'text-anchor': i ? (i === d.x.length - 1 ? 'end' : 'middle') : 'start' }, x)));
     const path = (ys, back) => { let s = '', pen = false; ys.forEach((v, i) => { if (v === null) { pen = false; return; } s += `${pen || back ? 'L' : 'M'}${X(i).toFixed(1)},${Y(v).toFixed(1)}`; pen = true; }); return s; };
     d.series.forEach((s, j) => {
       if (s.lo) {
